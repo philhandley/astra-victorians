@@ -21,13 +21,13 @@
   .sd .r { display: grid; grid-template-columns: 1fr auto auto; gap: 3mm; align-items: center; font-size: 9.8pt; flex: 1; border-top: 0.25mm solid #e6dfd3; }
   .sd .r label { display: flex; align-items: center; font-size: 9pt; color: var(--ink2); }
   .sd .r .chk { width: 4.6mm; height: 4.6mm; margin-right: 1.4mm; }
-  /* the drawing (traced from the photograph; the numbers over it are in the photograph's pixels) and the labels */
+  /* the drawing (the elevation from tools/school_elevation.py: 30 units a metre, the left edge 20.2 m, the top 17.3 m) and the labels */
   .main { display: grid; grid-template-columns: 1fr 70mm; gap: 5mm; align-items: stretch; flex: 1; min-height: 0; }
-  .dwg { position: relative; align-self: center; aspect-ratio: 1150 / 595; width: 100%; }
+  .dwg { position: relative; align-self: center; aspect-ratio: 1068 / 561; width: 100%; }
   .dwg img, .dwg svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
   .dwg .lead2 { stroke: var(--accent); stroke-width: 2.4; fill: none; }
   .dwg .dot { fill: var(--accent); }
-  .dwg text { fill: #fff; font: 700 21px var(--sans); text-anchor: middle; }
+  .dwg text { fill: #fff; font: 700 18px var(--sans); text-anchor: middle; }
   .dwg .cols { position: absolute; left: 0; top: 0; display: grid; gap: 1.6mm; font-size: 8.8pt; color: var(--ink2); }
   .dwg .cols b { font-size: 9pt; color: var(--ink); }
   .dwg .cols i { display: inline-block; width: 5mm; height: 5mm; border-radius: 1.2mm; border: 0.3mm solid var(--ink2); vertical-align: -1.2mm; margin-right: 1mm; }
@@ -49,7 +49,7 @@
   <header class="ph"><div class="t"><small>Astra Victorians · homework · the fast page</small>Our Victorian school, built in 1879</div><div class="pts">5<small>POINTS</small></div></header>
   <div class="top">
     <div>
-      <p class="lead">This is the front of Wrenbury School. The faint drawing is traced from the photograph.</p>
+      <p class="lead">This is the front of Wrenbury School, drawn flat and square on, the way an architect draws it. It is called an elevation.</p>
       <ol class="num">
         <li>Go over the faint lines in pencil.</li>
         <li>Write the name of each numbered part.</li>
@@ -68,14 +68,14 @@
 
   <div class="main">
     <div class="dwg">
-      <img src="../assets/img/wrenbury-trace.svg" alt="A faint line drawing of the front of Wrenbury School, traced from the photograph: a tree, a tiled roof, the bell tower with its spire and weathervane, a wall with a round date stone, two windows, a door and two big pointed gables with tall windows">
-      <svg viewBox="130 100 1150 595" aria-hidden="true">
-        <path class="lead2" d="M606 312 L572 344"/><circle class="dot" cx="620" cy="300" r="18"/><text x="620" y="307.500">1</text>
-        <path class="lead2" d="M338 346 L370 408"/><circle class="dot" cx="330" cy="330" r="18"/><text x="330" y="337.500">2</text>
-        <path class="lead2" d="M746 458 L708 482"/><circle class="dot" cx="760" cy="449" r="18"/><text x="760" y="456.500">3</text>
-        <path class="lead2" d="M1112 480 L1136 498"/><circle class="dot" cx="1098" cy="470" r="18"/><text x="1098" y="477.500">4</text>
-        <path class="lead2" d="M776 658 L790 626"/><circle class="dot" cx="770" cy="674" r="18"/><text x="770" y="681.500">5</text>
-        <path class="lead2" d="M894 660 L869 632"/><circle class="dot" cx="905" cy="674" r="18"/><text x="905" y="681.500">6</text>
+      <img src="../assets/img/wrenbury-elevation.svg" alt="A faint line drawing of the front of Wrenbury School, seen square on: from the left, a tall gable with three arched windows, the bell tower with its spire and weathervane, a window under its own little roof, a small gable with the round date stone, another window, the door, and two big gables with tall windows">
+      <svg viewBox="0 0 1068 561" aria-hidden="true">
+        <path class="lead2" d="M394 194 L353 241"/><circle class="dot" cx="405" cy="183" r="15"/><text x="405" y="189.500">1</text>
+        <path class="lead2" d="M594 246 L594 333"/><circle class="dot" cx="594" cy="231" r="15"/><text x="594" y="237.500">2</text>
+        <path class="lead2" d="M446 351 L488 367"/><circle class="dot" cx="432" cy="345" r="15"/><text x="432" y="351.500">3</text>
+        <path class="lead2" d="M893 382 L908 396"/><circle class="dot" cx="882" cy="372" r="15"/><text x="882" y="378.500">4</text>
+        <path class="lead2" d="M603 528 L603 494"/><circle class="dot" cx="603" cy="543" r="15"/><text x="603" y="549.500">5</text>
+        <path class="lead2" d="M716 532 L684 492"/><circle class="dot" cx="726" cy="543" r="15"/><text x="726" y="549.500">6</text>
       </svg>
       <div class="cols"><b>Colours</b><span><i style="background:#b5492f"></i>red bricks</span><span><i style="background:#9a5a41"></i>clay tiles</span><span><i style="background:#3c4a63"></i>blue bricks at the bottom</span></div>
     </div>
