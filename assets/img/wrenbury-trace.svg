@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="130 100 1150 595">
+<!-- Wrenbury School's road front, traced by hand from Mike Harris's photograph of 7 June 2006 (wrenbury-school.jpg,
+     CC BY-SA 2.0): the numbers are that photograph's own pixels (1280 x 852), read off gridded enlargements, so the
+     drawing lies exactly over it (dev/trace-check.html shows the two together; the picture starts 130 pixels in and 100 down; the tree is drawn smaller than it is, to leave room for the school). Only what the photograph shows is
+     drawn; the blue-brick diamonds under the date stone, hidden in it by the flagpole, are from the list entry. -->
+<g fill="none" stroke="#b3aa9d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- the ground -->
+  <path d="M130 656 L1280 650"/>
+
+  <!-- the tree in front of the left wing -->
+  <path d="M214 636 Q240 650 270 638 Q300 652 330 640 Q360 654 392 642 Q420 654 452 644 Q480 632 476 606 Q492 582 478 554 Q484 526 452 512 Q440 495 420 490 Q398 478 372 488 Q350 478 330 487 Q318 464 290 458 Q275 438 250 438 Q232 420 210 424 Q188 410 166 420 Q144 426 146 456 Q132 484 146 512 Q134 544 148 574 Q138 608 156 630 Q168 646 186 636"/>
+  <path d="M187 634 L184 656 M213 634 L217 656"/>
+
+  <!-- the left wing: its roof, and the white wooden gable end -->
+  <path d="M268 434 L248 357 L493 415"/>
+  <path d="M440 502 L472 503"/>
+  <path d="M412 427 L414 417 L422 418 L421 428 Z"/>
+  <path d="M248 357 L217 431 L221 440 L264 441 L268 434 Z"/>
+  <path d="M219 432 L267 435 M241 374 V432 M225 426 L237 398 L238 427 Z M246 425 L249 394 L262 428 Z"/>
+
+  <!-- the bell tower: square, then round, the white slatted bell stage, the spire and the weathervane -->
+  <path d="M472 468 V560 M578 468 V648 M528 472 V648"/>
+  <path d="M482 556 L528 557 L578 553"/>
+  <path d="M495 488 h6 v32 h-6 Z M550 486 h5 v34 h-5 Z"/>
+  <path d="M493 440 L472 468 L528 472 L578 468 L563 440 M528 440 V472"/>
+  <path d="M493 405 V440 H563 V405"/>
+  <path d="M500 378 L492 400 L491 405 H567 L567 400 L566 378"/>
+  <path d="M505 326 L500 378 H566 L563 326"/>
+  <path d="M503 338 H564 M502 348 H565 M501 358 H565 M501 368 H566 M522 338 V378 M548 338 V378"/>
+  <path d="M540 160 L529 188 L513 250 L502 300 L499 318 L500 326 H568 L569 318 L566 300 L558 250 L546 200 L545 188 Z M529 188 H545"/>
+  <path d="M540 160 V120 M533 139 H549 M536 129 H546 M537 121 L541 115 L545 121"/>
+  <circle cx="540" cy="157" r="3"/>
+
+  <!-- the long roof -->
+  <path d="M565 420 L690 404 M713 400 L955 386"/>
+  <path d="M660 434 L661 425 L668 425 L668 434 Z"/>
+  <path d="M730 527 L852 530"/>
+
+  <!-- the window by the tower, under its own little roof -->
+  <path d="M583 510 L655 506 L656 515 L586 520 Z"/>
+  <path d="M591 520 H641 V604 H591 Z M608 520 V604 M624 520 V604 M591 549 H641 M586 607 H646"/>
+
+  <!-- the chimney breast with the round date stone -->
+  <path d="M650 515 V650 M662 507 V650 M732 505 V650 M650 513 L662 507"/>
+  <path d="M659 509 L700 405 H708 L736 507 M668 507 L704 420 L727 505"/>
+  <path d="M699 405 V397 H711 V405"/>
+  <circle cx="696" cy="486" r="9"/><circle cx="696" cy="486" r="5.5"/>
+  <path d="M688 529 l6 6 l-6 6 l-6 -6 Z M706 529 l6 6 l-6 6 l-6 -6 Z M697 546 l6 6 l-6 6 l-6 -6 Z M688 563 l6 6 l-6 6 l-6 -6 Z M706 563 l6 6 l-6 6 l-6 -6 Z"/>
+
+  <!-- the second window, and the door under its pointed arch -->
+  <path d="M765 541 H820 V603 H765 Z M783 541 V603 M802 541 V603 M765 562 H820 M760 606 H826"/>
+  <path d="M856 648 V573 Q856 558 864 551 Q872 558 872 573 V648 M851 648 V572 Q851 553 864 544 Q877 553 877 572 V590"/>
+
+  <!-- the stone band under the windows, and the dark blue bricks at the bottom -->
+  <path d="M646 608 H650 M732 607 H760 M826 606 H851 M880 600 L920 599 M1005 598 H1060 M1062 598 H1133 M1243 598 H1280"/>
+  <path d="M580 640 L650 640 M662 640 H732 M732 640 L851 640 M880 640 L1280 638"/>
+
+  <!-- the first big gable: white wooden edges, a tall window -->
+  <path d="M866 523 L972 372 L1043 484 M878 523 L972 392 L1037 493 M866 523 H878"/>
+  <path d="M957 433 L975 404 L997 433 M951 434 H1003 M973 392 V404"/>
+  <path d="M877 523 V648"/>
+  <path d="M925 592 V470 H1000 V592 Z M920 595 H1005"/>
+  <path d="M929 588 V484 Q937.500 473 946 484 V588 Z M954 588 V484 Q962.500 473 971 484 V588 Z M979 588 V484 Q987.500 473 996 484 V588 Z M929 508 H946 M954 508 H971 M979 508 H996 M929 546 H946 M954 546 H971 M979 546 H996"/>
+
+  <!-- the second big gable, the tallest: three pointed windows under one arch -->
+  <path d="M1036 496 L1168 287 L1280 437 M1058 500 L1168 312 L1280 462 M1036 496 L1058 500"/>
+  <path d="M1108 394 Q1172 320 1252 400 M1168 312 V346"/>
+  <path d="M1061 505 V648"/>
+  <path d="M1083 545 H1123 V573 H1083 Z M1088 550 H1118 V568 H1088 Z"/>
+  <path d="M1138 590 V480 Q1146 440 1186 427 Q1228 440 1238 480 V590 Z M1133 593 H1243"/>
+  <path d="M1143 586 V482 Q1146 467 1155 461 Q1164 467 1167 482 V586 Z M1171 586 V462 Q1174 446 1184 439 Q1194 446 1197 462 V586 Z M1201 586 V482 Q1204 467 1213 461 Q1222 467 1225 482 V586 Z M1143 512 H1167 M1171 512 H1197 M1201 512 H1225 M1143 553 H1167 M1171 553 H1197 M1201 553 H1225"/>
+</g>
+</svg>
