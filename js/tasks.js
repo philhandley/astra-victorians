@@ -15,3 +15,14 @@ export const TASKS = [
   { id: 'landmark', pts: 0, bonus: true, title: 'Visit a Victorian landmark', brief: 'Visit a Victorian landmark or building. Take photographs, create sketches or make notes about what you have discovered.', img: 'anderton.jpg' },
 ];
 export const byId = id => TASKS.find(t => t.id === id);
+
+// The fast one-page version of seven tasks (sheets/fast-*.html), in a good order to do them: a short sitting each.
+export const FAST = [
+  { task: 'poem', sheet: 'fast-poem.html', pdf: 'fast-poem.pdf', preview: 'fast-poem.jpg', mins: '20 minutes', title: 'Copy four lines of a poem', desc: 'The Owl and the Pussy-Cat, or another short poem: lines to copy it on and a box for a picture.', pages: '1 page, A4' },
+  { task: 'queen-victoria-picture', sheet: 'fast-portrait.html', pdf: 'fast-portrait.pdf', preview: 'fast-portrait.jpg', mins: '20 minutes', title: 'Finish her portrait', desc: 'Her head, hair, crown and shoulders are drawn faintly in the frame. Go over them, give her a face, and colour her in.', pages: '1 page, A4' },
+  { task: 'model-school', sheet: 'fast-model.html', pdf: 'fast-model.pdf', preview: 'fast-model.jpg', mins: '25 minutes to build', title: 'Build it in LEGO, then a photo page', desc: 'Build your Astra Architect school in LEGO from its plan. Add three photos on the screen, print, and tick what your school has.', pages: '1 page, A4' },
+  { task: 'victorian-school', sheet: 'fast-school.html', pdf: 'fast-school.pdf', preview: 'fast-school.jpg', mins: '20 minutes', title: 'Draw over our own school', desc: 'A faint drawing of Wrenbury School in 1879 to go over and colour, six labels to write, and four same-or-different ticks.', pages: '1 page, A4 landscape' },
+  { task: 'fact-file', sheet: 'fast-fact-file.html', pdf: 'fast-fact-file.pdf', preview: 'fast-fact-file.jpg', mins: '20 minutes', title: 'Choose five facts, write five words', desc: 'Tap your five favourite facts and a picture on the screen. The page prints with one word missing from each fact to write in.', pages: '1 page, A4' },
+  { task: 'victorian-day', sheet: 'fast-day.html', pdf: 'fast-day.pdf', preview: 'fast-day.jpg', mins: '25 minutes', title: 'A little book to colour and finish', desc: 'One page that folds into a booklet: six pictures to colour, and one missing word to write on each page.', pages: '1 page, A4 landscape' },
+  { task: 'wrenbury-walk', sheet: 'fast-walk.html', pdf: 'fast-walk.pdf', preview: 'fast-walk.jpg', mins: 'a short walk, then 10 minutes', title: 'Six photos from a walk', desc: 'Take six photos on a short walk: three things people made, three natural things. Add them on the screen, print, and write what each one is.', pages: '1 page, A4' },
+];

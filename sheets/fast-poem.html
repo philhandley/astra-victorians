@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copy a Victorian poem: the fast page</title>
+<link rel="icon" href="../assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Instrument+Serif:ital@0;1&family=Lexend:wght@400;500;600;700&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="../css/sheet.css">
+<style>
+  .poem { background: var(--cream); border-radius: 4mm; padding: 4mm 6mm 3.5mm; }
+  .poem h2 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 21pt; color: var(--ink); margin: 0; line-height: 1.1; }
+  .poem .by { font-size: 10pt; color: var(--grey); margin: 0 0 2.5mm; }
+  .poem .by b { color: var(--ink); }
+  .poem .l { font-family: var(--hand); font-size: 16pt; line-height: 1.5; }
+  .poem .l.in { padding-left: 8mm; }
+  .flourish { font-family: 'Pinyon Script', cursive; font-size: 22pt; color: var(--grey); text-align: center; line-height: 1; margin: -1mm 0 0; }
+  .tips { font-size: 9.5pt; color: var(--grey); display: flex; gap: 5mm; justify-content: space-between; }
+  .tips b { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="toolbar"><div class="t"><a href="../tasks/poem.html">← Copy a Victorian poem</a><small>the fast page · 1 page, A4 · about 20 minutes</small></div>
+  <select id="pick" aria-label="Choose a short poem"></select>
+  <a class="b ghost" href="../pdf/fast-poem.pdf" download>Download PDF</a><button data-print>Print</button></div>
+
+<section class="page" id="pg"></section>
+
+<script type="module">
+import { POEMS } from '../js/poems.js';
+// The short ones only: four or five lines. ?poem=owl picks one (the PDF is The Owl and the Pussy-Cat).
+const short = POEMS.filter(p => p.lines.length <= 5), q = new URLSearchParams(location.search);
+const p = short.find(x => x.id === q.get('poem')) || short[0];
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const sel = document.getElementById('pick');
+sel.innerHTML = short.map(x => `<option value="${x.id}">${esc(x.title)}</option>`).join(''); sel.value = p.id;
+sel.addEventListener('change', () => { const u = new URL(location.href); u.searchParams.set('poem', sel.value); location.href = u; });
+const rows = p.lines.length + 3;                                   // a long line may need a second row
+document.getElementById('pg').innerHTML = `
+  <header class="ph"><div class="t"><small>Astra Victorians · homework · the fast page · ${p.victorian ? 'a Victorian poem' : 'a poem Victorians loved'}</small>${esc(p.title)}</div><div class="pts">5<small>POINTS</small></div></header>
+  <div class="poem"><h2>${esc(p.title)}</h2><p class="by">by <b>${esc(p.author)}</b>, ${p.year}, from <i>${esc(p.book)}</i>. ${esc(p.note)}</p>${p.lines.map((l, i) => `<div class="l ${i % 2 ? 'in' : ''}">${esc(l)}</div>`).join('')}</div>
+  <div class="flourish">~ copy it as neatly as you can ~</div>
+  <div class="hw">${'<div class="ln"></div>'.repeat(rows)}</div>
+  <div class="tips"><span><b>Tip:</b> one line at a time, finger spaces between words.</span><span><b>Tall letters</b> touch the top, <b>tails</b> hang down.</span></div>
+  <div class="box dash grow"><h3 style="margin:0">Draw a picture for the poem</h3></div>
+  <footer class="pf"><div class="nm">Name <span></span> Date <span class="sh"></span></div><div>The fast page</div></footer>`;
+</script>
+<script type="module" src="../js/sheet.js"></script>
+</body>
+</html>

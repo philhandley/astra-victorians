@@ -101,3 +101,22 @@ figure.ref img { width: 100%; height: var(--h, auto); display: block; border-rad
 figure.ref figcaption { font-size: 6.8pt; color: var(--grey); margin: 1.2mm 0.6mm 0.2mm; line-height: 1.25; }
 .refrow { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 3mm; }
 .withref { display: grid; gap: 4mm; align-items: start; }
+
+/* The fast one-page sheets: a gap to write one word in, photo slots that can be filled on screen, and things
+   that show on screen only (choosers, buttons) and never print. */
+.gap { display: inline-block; min-width: 26mm; height: 8.6mm; border-bottom: 0.4mm solid var(--ink2); vertical-align: -1.4mm; margin: 0 1mm; }
+.slot { position: relative; overflow: hidden; }
+.slot > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.slot.has { border-style: solid; }
+.slot .acts { position: absolute; left: 0; right: 0; bottom: 3mm; display: flex; gap: 2mm; justify-content: center; z-index: 2; }
+.slot button { border: 0; background: var(--ink); color: #fff; padding: 2.2mm 4.5mm; border-radius: 999px; font: 600 9.5pt var(--sans); cursor: pointer; box-shadow: 0 0.8mm 0 #000; }
+.slot button.ghost { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 0.4mm var(--line); }
+.helper { max-width: 210mm; margin: 0 auto 22px; background: #fff; border-radius: 14px; padding: 16px 20px; box-shadow: 0 6px 22px rgba(60, 46, 28, .1); font-family: var(--sans); font-size: 15px; line-height: 1.45; }
+.helper.wide { max-width: 297mm; }
+.helper h2 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 24px; margin: 0 0 4px; }
+.helper p { margin: 0 0 8px; }
+.helper a { color: var(--accent); font-weight: 600; }
+@media screen and (min-width: 1150px) { .helper { zoom: 1.2; } }
+@media screen and (min-width: 1500px) { .helper { zoom: 1.4; } }
+@media print { .screen { display: none !important; } }
+body.preview .screen { display: none !important; }

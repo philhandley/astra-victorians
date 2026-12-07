@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a model school: the fast page</title>
+<link rel="icon" href="../assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Instrument+Serif:ital@0;1&family=Lexend:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/sheet.css">
+<style>
+  .ticks { display: grid; grid-template-columns: auto 1fr; gap: 1.8mm 4mm; align-items: center; font-size: 10.5pt; }
+  .ticks b { font-weight: 600; }
+  .ticks div { display: flex; flex-wrap: wrap; gap: 1.5mm 5mm; align-items: center; }
+  .ticks label { display: flex; align-items: center; }
+  .ticks .chk { width: 5mm; height: 5mm; margin-right: 1.6mm; }
+  .ticks .w { display: inline-block; width: 30mm; border-bottom: 0.35mm solid var(--ink2); height: 5mm; }
+  .big { flex: 1.5; min-height: 0; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; flex: 1; min-height: 0; }
+  .pair .photo, .big.photo { align-content: end; padding-bottom: 12mm; }
+  .slot .tag { position: absolute; left: 3mm; top: 2.4mm; z-index: 2; background: rgba(255, 255, 255, .92); border-radius: 999px; padding: .6mm 3mm; font-size: 8.6pt; font-weight: 600; color: var(--ink); }
+  .has2 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8mm 4mm; font-size: 10pt; }
+  .has2 label { display: flex; align-items: center; }
+  .has2 .chk { width: 5mm; height: 5mm; margin-right: 1.8mm; }
+  .best { display: flex; align-items: flex-end; gap: 3mm; font-weight: 600; font-size: 11pt; }
+  .best span { flex: 1; height: 9mm; border-bottom: 0.4mm solid var(--ink2); }
+</style>
+</head>
+<body>
+<div class="toolbar"><div class="t"><a href="../tasks/model-school.html">← Build a model school</a><small>the fast page · 1 page, A4 · about 25 minutes to build</small></div><a class="b ghost" href="../pdf/fast-model.pdf" download>Download PDF</a><button data-print>Print</button></div>
+
+<div class="helper screen">
+  <h2>The quick way to build it</h2>
+  <p><b>1.</b> Print the plan of your school from <a href="https://philhandley.github.io/astra-architect/v2/">Astra Architect</a>. <b>2.</b> Build it in LEGO from the plan: one colour of brick for each kind of room. <b>3.</b> Take three photos, press <b>Add a photo</b> in each box, then print.</p>
+  <p>The photos stay on this device. They are not sent anywhere. Or print the page empty and stick paper photos in.</p>
+</div>
+
+<section class="page">
+  <header class="ph"><div class="t"><small>Astra Victorians · homework · the fast page</small>My model school</div><div class="pts">15<small>POINTS</small></div></header>
+  <div class="ticks">
+    <b>My school is</b><div><label><span class="chk"></span>Victorian</label><label><span class="chk"></span>modern</label><label><span class="chk"></span>my own dream school</label></div>
+    <b>I built it with</b><div><label><span class="chk"></span>LEGO</label><label><span class="chk"></span>boxes and card</label><label><span class="chk"></span>a paper cut-out</label><label><span class="chk"></span><span class="w"></span></label></div>
+  </div>
+  <div class="photo slot big" data-slot="model-front"><span class="tag">The front of my school</span>stick a photo here</div>
+  <div class="pair">
+    <div class="photo slot" data-slot="model-above"><span class="tag">From above</span>stick a photo here</div>
+    <div class="photo slot" data-slot="model-me"><span class="tag">Me building it</span>stick a photo here</div>
+  </div>
+  <div class="box">
+    <h3>My school has</h3>
+    <div class="has2">
+      <label><span class="chk"></span>big windows</label><label><span class="chk"></span>a hall</label><label><span class="chk"></span>a playground</label>
+      <label><span class="chk"></span>a library</label><label><span class="chk"></span>a garden</label><label><span class="chk"></span>solar panels</label>
+      <label><span class="chk"></span>a bell tower</label><label><span class="chk"></span>a ramp or wide doors</label><label><span class="chk"></span>something only mine has</label>
+    </div>
+  </div>
+  <div class="best">The part I am most proud of is<span></span></div>
+  <footer class="pf"><div class="nm">Name <span></span> Date <span class="sh"></span></div><div>The fast page</div></footer>
+</section>
+
+<script type="module" src="../js/sheet.js"></script>
+<script type="module" src="../js/fast.js"></script>
+</body>
+</html>

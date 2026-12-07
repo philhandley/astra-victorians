@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Queen Victoria fact file: the fast page</title>
+<link rel="icon" href="../assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Instrument+Serif:ital@0;1&family=Lexend:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/sheet.css">
+<style>
+  .ff { display: grid; grid-template-columns: 58mm 1fr; gap: 6mm; align-items: stretch; }
+  .ff figure.ref img { height: 62mm; object-position: top; }
+  .ff .det { display: flex; flex-direction: column; justify-content: space-between; }
+  .ff .det .d { display: flex; align-items: flex-end; gap: 2mm; font-weight: 600; font-size: 12.5pt; }
+  .ff .det .d .gap { flex: 0 0 38mm; height: 10mm; }
+  .ff .det .tiny { margin: 0; }
+  .five { display: grid; gap: 1.5mm; flex: 1; min-height: 0; align-content: space-evenly; }
+  .five .f { display: grid; grid-template-columns: 8.5mm 1fr; gap: 3mm; align-items: center; font-size: 12.5pt; line-height: 1.3; min-height: 13mm; }
+  .five .f i { width: 7.6mm; height: 7.6mm; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; font-style: normal; font-weight: 700; font-size: 10.5pt; }
+  .five .f .gap { min-width: 34mm; }
+  .wb { display: grid; grid-template-columns: auto 1fr; gap: 4mm; align-items: center; }
+  .wb .h3 { margin: 0; }
+  .wb .wordbank span { background: #fff; font-size: 12pt; padding: 1.2mm 4.5mm; }
+  .strip { position: relative; height: 24mm; margin: 2mm 2mm 0; }
+  .strip .bar { position: absolute; left: 0; right: 0; top: 12mm; height: 1mm; background: var(--ink); }
+  .strip .dot { position: absolute; top: 9.5mm; width: 6mm; height: 6mm; border-radius: 50%; background: #fff; border: 0.6mm solid var(--accent); transform: translateX(-50%); }
+  .strip .lab { position: absolute; top: 0; transform: translateX(-50%); font-size: 10.5pt; font-weight: 700; white-space: nowrap; text-align: center; }
+  .strip .lab.b { top: 17mm; font-weight: 400; font-size: 9pt; color: var(--grey); }
+  /* the chooser (screen only) */
+  .pickf { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0 14px; }
+  .pickf button { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 30px 1fr 40px; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 12px; background: var(--cream); font: 500 15px/1.35 var(--sans); min-height: 56px; }
+  .pickf button .n { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; font-weight: 700; color: #fff; }
+  .pickf button.on { background: #fdebd9; box-shadow: inset 0 0 0 2px var(--accent); }
+  .pickf button.on .n { background: var(--accent); border-color: var(--accent); }
+  .pickf button .say { width: 38px; height: 38px; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: inset 0 0 0 1.5px var(--line); }
+  .pickf button .say.on { background: var(--accent); color: #fff; }
+  .pickf button .say svg { width: 20px; height: 20px; }
+  .pickp { display: flex; gap: 10px; flex-wrap: wrap; }
+  .pickp button { all: unset; cursor: pointer; border-radius: 10px; overflow: hidden; box-shadow: inset 0 0 0 2px transparent; padding: 3px; line-height: 0; }
+  .pickp button.on { box-shadow: inset 0 0 0 3px var(--accent); }
+  .pickp img { width: 86px; height: 104px; object-fit: cover; object-position: top; border-radius: 8px; }
+  @media (max-width: 700px) { .pickf { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="toolbar"><div class="t"><a href="../tasks/fact-file.html">← Queen Victoria fact file</a><small>the fast page · 1 page, A4 · about 20 minutes</small></div><a class="b ghost" href="../pdf/fast-fact-file.pdf" download>Download PDF</a><button data-print>Print</button></div>
+
+<div class="helper screen">
+  <h2>Choose your five facts</h2>
+  <p>Tap the five facts you like best. Tap one again to take it off. Press the speaker to hear a fact. Then choose a picture and press <b>Print</b>. On the paper, one word is missing from each fact for you to write in.</p>
+  <p id="count" style="font-weight:600"></p>
+  <div class="pickf" id="pickf"></div>
+  <p><b>Choose a picture</b></p>
+  <div class="pickp" id="pickp"></div>
+</div>
+
+<section class="page">
+  <header class="ph"><div class="t"><small>Astra Victorians · homework · the fast page</small>Queen Victoria: my fact file</div><div class="pts">15<small>POINTS</small></div></header>
+  <div class="ff">
+    <figure class="ref" id="pic"></figure>
+    <div class="det">
+      <p class="lead">Find the missing years and the missing name on her life line at the bottom of the page.</p>
+      <div class="d">She was born in<span class="gap"></span></div>
+      <div class="d">She became queen in<span class="gap"></span></div>
+      <div class="d">She married Prince<span class="gap"></span></div>
+      <div class="d">She died in<span class="gap"></span></div>
+    </div>
+  </div>
+  <div class="h3" style="margin:1mm 0 0">Five facts I chose</div>
+  <div class="five" id="five"></div>
+  <div class="box"><div class="wb"><div class="h3">Words to use</div><div class="wordbank" id="words"></div></div></div>
+  <div class="box">
+    <h3>Her life on a line</h3>
+    <div class="strip">
+      <div class="bar"></div>
+      <div class="lab" style="left:5%">1819</div><div class="dot" style="left:5%"></div><div class="lab b" style="left:5%">born</div>
+      <div class="lab" style="left:27%">1837</div><div class="dot" style="left:27%"></div><div class="lab b" style="left:27%">becomes queen</div>
+      <div class="lab" style="left:49%">1840</div><div class="dot" style="left:49%"></div><div class="lab b" style="left:49%">marries Prince Albert</div>
+      <div class="lab" style="left:72%">1897</div><div class="dot" style="left:72%"></div><div class="lab b" style="left:72%">60 years as queen</div>
+      <div class="lab" style="left:94%">1901</div><div class="dot" style="left:94%"></div><div class="lab b" style="left:94%">dies</div>
+    </div>
+  </div>
+  <footer class="pf"><div class="nm">Name <span></span> Date <span class="sh"></span></div><div>The fast page</div></footer>
+</section>
+
+<script type="module">
+import { QUICK_FACTS, PICTURES } from '../js/victoria.js';
+import { CREDITS } from '../js/credits.js';
+import { say } from '../js/speak.js';
+const KEY = 'astravic-fastfacts', speaker = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+const full = f => (f.t[0] + ' ' + f.t[1] + (/^[.,!?]/.test(f.t[2]) ? '' : ' ') + f.t[2]).trim();
+let state = { facts: ['queen18', 'reign63', 'nine', 'dash', 'stamp'], pic: PICTURES[0].file };
+try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && Array.isArray(s.facts) && s.facts.length <= 5 && s.facts.every(id => QUICK_FACTS.some(f => f.id === id))) state = { ...state, ...s }; } catch (e) { /* first visit */ }
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* this visit only */ } };
+
+function sheet() {
+  const chosen = state.facts.map(id => QUICK_FACTS.find(f => f.id === id));
+  document.getElementById('five').innerHTML = chosen.map((f, i) => `<div class="f"><i>${i + 1}</i><div>${f.t[0]}<span class="gap" ${/^[.,!?]/.test(f.t[2]) ? 'style="margin-right:0"' : ''}></span>${f.t[2]}</div></div>`).join('');
+  // the words in a different order from the facts
+  let words = chosen.map(f => f.t[1]).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+  words = [...words.slice(2), ...words.slice(0, 2)];
+  if (words.length > 1 && words.every((w, i) => w === chosen[i].t[1])) words.push(words.shift());
+  document.getElementById('words').innerHTML = words.map(w => `<span>${w}</span>`).join('');
+  const p = PICTURES.find(x => x.file === state.pic) || PICTURES[0], c = CREDITS[p.file] || {};
+  document.getElementById('pic').innerHTML = `<img src="../assets/img/${p.file}" alt="${p.alt}"><figcaption>${p.cap}${c.credit ? ' · ' + c.credit : ''}</figcaption>`;
+}
+function chooser() {
+  document.getElementById('pickf').innerHTML = QUICK_FACTS.map(f => { const n = state.facts.indexOf(f.id); return `<button type="button" data-id="${f.id}" class="${n >= 0 ? 'on' : ''}" aria-pressed="${n >= 0}"><span class="n">${n >= 0 ? n + 1 : ''}</span><span>${full(f)}</span><span class="say" role="button" aria-label="Read it aloud">${speaker}</span></button>`; }).join('');
+  const left = 5 - state.facts.length;
+  document.getElementById('count').textContent = left ? `Choose ${left} more.` : 'You have five. Tap another fact to swap it in.';
+  document.getElementById('pickp').innerHTML = PICTURES.map(p => `<button type="button" data-pic="${p.file}" class="${p.file === state.pic ? 'on' : ''}" aria-label="${p.cap}"><img src="../assets/img/${p.file}" alt=""></button>`).join('');
+}
+document.getElementById('pickf').addEventListener('click', e => {
+  const b = e.target.closest('button[data-id]'); if (!b) return;
+  const f = QUICK_FACTS.find(x => x.id === b.dataset.id), sp = e.target.closest('.say');
+  if (sp) { say(full(f), sp); return; }
+  const at = state.facts.indexOf(f.id);
+  if (at >= 0) state.facts = state.facts.filter(id => id !== f.id);                       // tap again to take it off
+  else state.facts = [...(state.facts.length >= 5 ? state.facts.slice(1) : state.facts), f.id];   // a sixth pushes the oldest out
+  keep(); chooser(); sheet();
+});
+document.getElementById('pickp').addEventListener('click', e => {
+  const b = e.target.closest('button[data-pic]'); if (!b) return;
+  state.pic = b.dataset.pic; keep(); chooser(); sheet();
+});
+chooser(); sheet();
+</script>
+<script type="module" src="../js/sheet.js"></script>
+</body>
+</html>

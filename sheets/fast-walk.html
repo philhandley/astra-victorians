@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A walk around Wrenbury: the fast page</title>
+<link rel="icon" href="../assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Instrument+Serif:ital@0;1&family=Lexend:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/sheet.css">
+<style>
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; flex: 1; min-height: 0; }
+  .col { display: flex; flex-direction: column; gap: 3mm; min-height: 0; }
+  .col .hd { background: var(--cream); border-radius: 3.5mm; padding: 2.2mm 3.5mm; }
+  .col .hd b { display: block; font-size: 12pt; }
+  .col .hd b::before { content: ''; display: inline-block; width: 2.2mm; height: 2.2mm; border-radius: 50%; background: var(--accent); margin-right: 2mm; vertical-align: 0.35mm; }
+  .col .hd span { font-size: 9.6pt; color: var(--ink2); }
+  .col .s { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 1.5mm; }
+  .col .s .photo { flex: 1; min-height: 0; }
+  .col .s .nm { display: flex; align-items: flex-end; gap: 2.5mm; font-weight: 600; font-size: 11pt; }
+  .col .s .nm i { font-style: normal; width: 6.4mm; height: 6.4mm; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; font-size: 9pt; font-weight: 700; flex: none; }
+  .col .s .nm span { flex: 1; height: 8.6mm; border-bottom: 0.4mm solid var(--ink2); }
+</style>
+</head>
+<body>
+<div class="toolbar"><div class="t"><a href="../tasks/wrenbury-walk.html">← A walk around Wrenbury</a><small>the fast page · 1 page, A4 · a short walk, then 10 minutes</small></div><a class="b ghost" href="../pdf/fast-walk.pdf" download>Download PDF</a><button data-print>Print</button></div>
+
+<div class="helper screen">
+  <h2>The quick way to do the walk</h2>
+  <p><b>1.</b> On the walk, take six photos: three things people made, and three natural things. <b>2.</b> Open this page on the same phone or tablet and press <b>Add a photo</b> in each box. <b>3.</b> Print it, then write what each one is.</p>
+  <p>The photos stay on this device. They are not sent anywhere. Or print the page empty and stick paper photos in, or draw.</p>
+</div>
+
+<section class="page">
+  <header class="ph"><div class="t"><small>Astra Victorians · homework · the fast page</small>My Wrenbury walk: what I spotted</div><div class="pts">5<small>POINTS</small></div></header>
+  <div class="cols">
+    <div class="col">
+      <div class="hd"><b>Human features</b><span>Made by people: a church, a school, a bridge, a canal, a road, a shop.</span></div>
+      <div class="s"><div class="photo slot" data-slot="walk-h1">a photo or a drawing</div><div class="nm"><i>1</i>It is<span></span></div></div>
+      <div class="s"><div class="photo slot" data-slot="walk-h2">a photo or a drawing</div><div class="nm"><i>2</i>It is<span></span></div></div>
+      <div class="s"><div class="photo slot" data-slot="walk-h3">a photo or a drawing</div><div class="nm"><i>3</i>It is<span></span></div></div>
+    </div>
+    <div class="col">
+      <div class="hd"><b>Physical features</b><span>Natural: a river, a tree, a field, a hedge, a pond, the sky.</span></div>
+      <div class="s"><div class="photo slot" data-slot="walk-p1">a photo or a drawing</div><div class="nm"><i>1</i>It is<span></span></div></div>
+      <div class="s"><div class="photo slot" data-slot="walk-p2">a photo or a drawing</div><div class="nm"><i>2</i>It is<span></span></div></div>
+      <div class="s"><div class="photo slot" data-slot="walk-p3">a photo or a drawing</div><div class="nm"><i>3</i>It is<span></span></div></div>
+    </div>
+  </div>
+  <footer class="pf"><div class="nm">Name <span></span> Date <span class="sh"></span></div><div>The fast page</div></footer>
+</section>
+
+<script type="module" src="../js/sheet.js"></script>
+<script type="module" src="../js/fast.js"></script>
+</body>
+</html>

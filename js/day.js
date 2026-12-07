@@ -42,3 +42,14 @@ export const DAY_FACTS = [
   { kid: 'There was no electric light. Towns had gas lamps, and many homes used candles and oil lamps.', src: 'https://en.wikipedia.org/wiki/Gas_lighting', srcName: 'Wikipedia' },
   { kid: 'Some poorer children had jobs instead of school. From 1880 the law said every child aged 5 to 10 must go to school.', src: 'https://www.ascl.org.uk/Leader/Issues/2024-Spring-term/The-news-from-1874', srcName: 'ASCL' },
 ];
+
+// For the fast one-page booklet (sheets/fast-day.html): six moments of a poorer child's day, from POOR_DAY above,
+// each a sentence with one word left out to write in: [before, the missing word, after]. pic names a drawing to colour.
+export const QUICK_DAY = [
+  { hour: 6, time: '6 o\'clock', label: 'Wake up', pic: 'bed', t: ['I wake up in a shared bed. I wash in cold', 'water', '.'] },
+  { hour: 7, time: '7 o\'clock', label: 'Chores', pic: 'pump', t: ['Before school I fetch water from the', 'pump', '.'] },
+  { hour: 9, time: '9 o\'clock', label: 'School', pic: 'slate', t: ['The bell rings. I write on a', 'slate', '.'] },
+  { hour: 12, time: '12 o\'clock', label: 'Dinner', pic: 'bread', t: ['I walk home for dinner. I eat bread and', 'cheese', '.'] },
+  { hour: 5, time: '5 o\'clock', label: 'Play', pic: 'hoop', t: ['After tea I play with my hoop and', 'stick', '.'] },
+  { hour: 8, time: '8 o\'clock', label: 'Bedtime', pic: 'candle', t: ['I go to bed by the light of a', 'candle', '.'] },
+];

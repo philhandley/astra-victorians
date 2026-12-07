@@ -39,6 +39,11 @@
 
   <div class="tracker" id="tracker"><div class="big">0 <small>points so far</small></div><p></p></div>
 
+  <section class="group" id="fast">
+    <div class="group-head"><h2>Short of time?</h2><p>A fast page for seven of the tasks: one sheet each, one short sitting.</p></div>
+    <div class="printables" id="fastlist"></div>
+  </section>
+
   <div id="groups"></div>
 
   <section class="group">
@@ -62,7 +67,7 @@
 <footer class="site"><div class="wrap">Astra Victorians, made at home for a Year 2 Victorians topic, autumn 2026. Pictures are public domain or Creative Commons; see <a href="grown-ups.html#credits">credits</a>. No accounts, no tracking: ticks are saved on this device only.</div></footer>
 
 <script type="module">
-import { TASKS } from './js/tasks.js';
+import { TASKS, FAST, byId } from './js/tasks.js';
 import { CREDITS } from './js/credits.js';
 const groups = [
   { pts: 5, title: '5 points', blurb: 'Quick ones for a rainy afternoon.' },
@@ -81,6 +86,13 @@ document.getElementById('groups').innerHTML = groups.map(g => `
         <div class="foot"><a href="tasks/${t.id}.html">Open →</a><label class="tick"><input type="checkbox"> Done</label></div>
       </article>`).join('')}</div>
   </section>`).join('');
+const printer = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6z"/></svg>';
+document.getElementById('fastlist').innerHTML = FAST.map(f => `
+  <div class="printable">
+    <a class="pv" href="sheets/${f.sheet}"><img src="assets/previews/${f.preview}" alt="" loading="lazy"></a>
+    <h3>${esc(f.title)}</h3><p>${esc(f.desc)}</p><span class="pages">${byId(f.task).pts} points · ${esc(f.mins)}</span>
+    <div class="acts"><a class="btn" href="sheets/${f.sheet}">${printer} Open and print</a><a class="btn ghost" href="tasks/${f.task}.html">The whole task</a></div>
+  </div>`).join('');
 const c = CREDITS['classroom.jpg']; if (c) document.getElementById('herocap').textContent = c.caption + ' · ' + c.credit;
 import('./js/site.js');
 </script>

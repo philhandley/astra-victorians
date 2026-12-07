@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Victorian school: the fast page</title>
+<link rel="icon" href="../assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Instrument+Serif:ital@0;1&family=Lexend:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/sheet.css">
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  .top { display: grid; grid-template-columns: 92mm 48mm 1fr; gap: 4mm; align-items: stretch; }
+  .top .lead { font-size: 10.5pt; margin-bottom: 1.6mm; }
+  .top .num { gap: 1.4mm; font-size: 10pt; }
+  .top .num li { grid-template-columns: 6.6mm 1fr; gap: 2mm; align-items: center; }
+  .top .num li::before { width: 6mm; height: 6mm; font-size: 8.5pt; }
+  .sd { padding: 2.4mm 3.5mm; display: flex; flex-direction: column; }
+  .sd h3 { font-size: 10.5pt; margin-bottom: 1mm; }
+  .sd .r { display: grid; grid-template-columns: 1fr auto auto; gap: 3mm; align-items: center; font-size: 9.8pt; flex: 1; border-top: 0.25mm solid #e6dfd3; }
+  .sd .r label { display: flex; align-items: center; font-size: 9pt; color: var(--ink2); }
+  .sd .r .chk { width: 4.6mm; height: 4.6mm; margin-right: 1.4mm; }
+  /* the drawing: the faint outline with label lines over it (the numbers are pixels of the outline picture) */
+  .dwg { position: relative; aspect-ratio: 2488 / 925; width: 100%; flex: none; }
+  .dwg img { position: absolute; left: 0; top: 0; width: 100%; display: block; }
+  .dwg svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .dwg .lab { stroke: var(--ink2); stroke-width: 3.2; }
+  .dwg .lead2 { stroke: var(--accent); stroke-width: 2.6; fill: none; }
+  .dwg .dot { fill: var(--accent); }
+  .dwg .words { position: absolute; left: 70%; top: 2%; width: 30%; }
+  .dwg .words b { display: block; font-size: 9pt; margin: 0 0 1.2mm 1mm; }
+  .dwg .words .wordbank { gap: 1.4mm 1.6mm; }
+  .dwg .words .wordbank span { font-size: 9.6pt; padding: 0.9mm 3mm; }
+  .dwg .cols { position: absolute; left: 0; top: 2%; display: grid; gap: 1.6mm; font-size: 8.8pt; color: var(--ink2); }
+  .dwg .cols b { font-size: 9pt; color: var(--ink); }
+  .dwg .cols i { display: inline-block; width: 5mm; height: 5mm; border-radius: 1.2mm; border: 0.3mm solid var(--ink2); vertical-align: -1.2mm; margin-right: 1mm; }
+  .one { display: flex; align-items: flex-end; gap: 3mm; font-weight: 600; font-size: 10.5pt; }
+  .one span { flex: 1; height: 8.5mm; border-bottom: 0.4mm solid var(--ink2); }
+</style>
+</head>
+<body>
+<div class="toolbar"><div class="t"><a href="../tasks/victorian-school.html">← Draw and label a Victorian school</a><small>the fast page · 1 page, A4 landscape · about 20 minutes</small></div><a class="b ghost" href="../pdf/fast-school.pdf" download>Download PDF</a><button data-print>Print</button></div>
+
+<section class="page land">
+  <header class="ph"><div class="t"><small>Astra Victorians · homework · the fast page</small>Our school when it was new, in 1879</div><div class="pts">5<small>POINTS</small></div></header>
+  <div class="top">
+    <div>
+      <p class="lead">This is the front of Wrenbury School, drawn from an old map and a photograph.</p>
+      <ol class="num">
+        <li>Go over the faint lines in pencil.</li>
+        <li>Write a label on each of the six lines.</li>
+        <li>Colour it in.</li>
+      </ol>
+    </div>
+    <figure class="ref" data-img="wrenbury-school.jpg" data-cap="The real school in 2006" style="--h:25mm"></figure>
+    <div class="box sd">
+      <h3>A Victorian school. Is ours the same or different today?</h3>
+      <div class="r"><span>Children wrote on slates.</span><label><span class="chk"></span>same</label><label><span class="chk"></span>different</label></div>
+      <div class="r"><span>Up to 80 children in one room.</span><label><span class="chk"></span>same</label><label><span class="chk"></span>different</label></div>
+      <div class="r"><span>Desks in rows, all facing the front.</span><label><span class="chk"></span>same</label><label><span class="chk"></span>different</label></div>
+      <div class="r"><span>Boys and girls had their own doors.</span><label><span class="chk"></span>same</label><label><span class="chk"></span>different</label></div>
+    </div>
+  </div>
+
+  <div class="dwg">
+    <img src="../assets/img/wrenbury-outline.png" alt="A faint line drawing of the front of Wrenbury School: a long low building with a bell tower and spire, chimneys, tall windows and two big gables">
+    <svg viewBox="0 0 2488 925" aria-hidden="true">
+      <!-- bell tower -->
+      <path class="lab" d="M640 128H1145"/><path class="lead2" d="M632 120L578 148"/><circle class="dot" cx="574" cy="150" r="9"/>
+      <!-- tiled roof -->
+      <path class="lab" d="M640 300H1145"/><path class="lead2" d="M800 308V462"/><circle class="dot" cx="800" cy="468" r="9"/>
+      <!-- chimney -->
+      <path class="lab" d="M1190 128H1600"/><path class="lead2" d="M1606 134L1636 262"/><circle class="dot" cx="1638" cy="270" r="9"/>
+      <!-- date stone -->
+      <path class="lab" d="M1190 300H1600"/><path class="lead2" d="M1184 306L1080 500"/><circle class="dot" cx="1076" cy="507" r="9"/>
+      <!-- tall windows -->
+      <path class="lab" d="M150 915H655"/><path class="lead2" d="M662 906L736 742"/><circle class="dot" cx="739" cy="735" r="9"/>
+      <!-- red bricks -->
+      <path class="lab" d="M1250 915H1755"/><path class="lead2" d="M1243 906L1168 712"/><circle class="dot" cx="1165" cy="705" r="9"/>
+    </svg>
+    <div class="words"><b>Words to use</b><div class="wordbank"><span>red bricks</span><span>chimney</span><span>bell tower</span><span>tall windows</span><span>date stone</span><span>tiled roof</span></div></div>
+    <div class="cols"><b>Colours</b><span><i style="background:#b5492f"></i>red bricks</span><span><i style="background:#9a5a41"></i>clay tiles</span><span><i style="background:#3c4a63"></i>blue bricks at the bottom</span></div>
+  </div>
+
+  <div class="one">One thing that is different at my school today:<span></span></div>
+  <footer class="pf"><div class="nm">Name <span></span> Date <span class="sh"></span></div><div>The fast page</div></footer>
+</section>
+
+<script type="module" src="../js/sheet.js"></script>
+</body>
+</html>

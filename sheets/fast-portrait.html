@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A picture of Queen Victoria: the fast page</title>
+<link rel="icon" href="../assets/icons/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Instrument+Serif:ital@0;1&family=Lexend:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/sheet.css">
+<style>
+  .oval { flex: 1; min-height: 0; position: relative; }
+  .oval svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .oval .ghost path, .oval .ghost ellipse, .oval .ghost circle { fill: none; stroke: #c3baad; stroke-width: 0.7; stroke-linecap: round; stroke-linejoin: round; }
+  .oval .ghost .g { stroke: #d9d2c6; stroke-dasharray: 1.6 1.6; stroke-width: 0.5; }
+  .caption { display: flex; gap: 3mm; align-items: baseline; font-family: var(--serif); font-size: 13pt; justify-content: center; }
+  .caption span { width: 60mm; border-bottom: 0.4mm solid var(--ink); }
+  .todo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+  .todo div { border: 0.4mm solid var(--line); border-radius: 3mm; padding: 2mm 3mm; font-size: 10pt; display: grid; grid-template-columns: 7mm 1fr; gap: 2mm; align-items: start; }
+  .todo i { width: 6.4mm; height: 6.4mm; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; font-style: normal; font-weight: 700; font-size: 9pt; }
+  .pal { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2mm; }
+  .pal div { display: flex; align-items: center; gap: 1.6mm; font-size: 9pt; }
+  .pal i { display: block; width: 8mm; height: 6mm; border-radius: 1.6mm; border: 0.3mm solid var(--ink); flex: none; }
+</style>
+</head>
+<body>
+<div class="toolbar"><div class="t"><a href="../tasks/queen-victoria-picture.html">← A picture of Queen Victoria</a><small>the fast page · 1 page, A4 · about 20 minutes</small></div><a class="b ghost" href="../pdf/fast-portrait.pdf" download>Download PDF</a><button data-print>Print</button></div>
+
+<section class="page">
+  <header class="ph"><div class="t"><small>Astra Victorians · homework · the fast page</small>My portrait of Queen Victoria</div><div class="pts">5<small>POINTS</small></div></header>
+  <div class="withref" style="grid-template-columns: 1fr 30mm 30mm">
+    <div>
+      <p class="lead" style="margin-bottom:2.5mm">Her head, hair, crown and shoulders are drawn very faintly in the frame. The face is left for you.</p>
+      <div class="pal">
+        <div><i style="background:#2b1d14"></i>brown hair</div>
+        <div><i style="background:#f3e3d6"></i>pale skin</div>
+        <div><i style="background:#1d4e9b"></i>blue sash</div>
+        <div><i style="background:#d9a62b"></i>gold crown</div>
+        <div><i style="background:#f7f4ee"></i>white dress</div>
+      </div>
+    </div>
+    <figure class="ref" data-img="victoria-young.jpg" data-cap="Young Victoria, painted in 1842" style="--h:32mm;--pos:top"></figure>
+    <figure class="ref" data-img="victoria-bassano.jpg" data-cap="Old Victoria, photographed in 1882" style="--h:32mm;--pos:top"></figure>
+  </div>
+  <div class="todo">
+    <div><i>1</i><span>Go over the faint lines in pencil.</span></div>
+    <div><i>2</i><span>Give her a face: two small eyes, a nose and a serious mouth.</span></div>
+    <div><i>3</i><span>Add jewels, a necklace and lace. Then colour her in.</span></div>
+  </div>
+  <div class="oval">
+    <svg viewBox="0 0 184 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="An oval picture frame with Queen Victoria's head, hair, crown and shoulders drawn faintly inside">
+      <defs><clipPath id="in"><ellipse cx="92" cy="98" rx="69.4" ry="81.4"/></clipPath></defs>
+      <rect x="3" y="3" width="178" height="194" rx="4" fill="none" stroke="#1f1a17" stroke-width="1.2"/>
+      <rect x="7" y="7" width="170" height="186" rx="3" fill="none" stroke="#1f1a17" stroke-width="0.4"/>
+      <ellipse cx="92" cy="98" rx="70" ry="82" fill="none" stroke="#1f1a17" stroke-width="0.9"/>
+      <ellipse cx="92" cy="98" rx="73" ry="85" fill="none" stroke="#1f1a17" stroke-width="0.4" stroke-dasharray="1 1.5"/>
+      <g fill="none" stroke="#1f1a17" stroke-width="0.6">
+        <path d="M12 12c6 0 10 4 10 10M172 12c-6 0-10 4-10 10M12 188c6 0 10-4 10-10M172 188c-6 0-10-4-10-10"/>
+        <path d="M14 14c4 1 7 4 8 8M170 14c-4 1-7 4-8 8M14 186c4-1 7-4 8-8M170 186c-4-1-7-4-8-8"/>
+      </g>
+      <!-- the faint guide: the six-step drawing from the long sheet, without the face -->
+      <g class="ghost" clip-path="url(#in)"><g transform="translate(22 12) scale(1.4)">
+        <path class="g" d="M50 16v64M24 50h52"/>
+        <ellipse cx="50" cy="48" rx="26" ry="32"/>
+        <path d="M26 42c0-18 10-26 24-26s24 8 24 26M50 16v6M26 42c-6 4-8 14-4 20 4 4 8 0 8-6M74 42c6 4 8 14 4 20-4 4-8 0-8-6"/>
+        <path d="M42 78v8c-16 4-28 10-32 22M58 78v8c16 4 28 10 32 22M22 100c8 2 16-2 28-2s20 4 28 2"/>
+        <path d="M36 20l4-10 6 6 4-10 4 10 6-6 4 10M36 20h28"/>
+        <path d="M62 88c-8 6-14 14-16 22M70 92c-8 6-14 12-16 18"/>
+      </g></g>
+      <text x="92" y="196" text-anchor="middle" font-family="Instrument Serif, serif" font-size="4.2" fill="#6b635a">PAINTED IN THE YEAR 2026</text>
+    </svg>
+  </div>
+  <div class="caption">Queen Victoria, by <span></span></div>
+  <footer class="pf"><div class="nm">Name <span></span> Date <span class="sh"></span></div><div>The fast page</div></footer>
+</section>
+
+<script type="module" src="../js/sheet.js"></script>
+</body>
+</html>

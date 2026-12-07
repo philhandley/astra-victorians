@@ -64,3 +64,20 @@ export const PICTURES = [
   { file: 'penny-black.jpg', alt: 'The Penny Black stamp', cap: 'The Penny Black, 1840' },
   { file: 'victoria-family.jpg', alt: 'Painting of Victoria, Albert and five children', cap: 'The royal family in 1846, by Winterhalter' },
 ];
+
+// For the fast one-page fact file (sheets/fast-fact-file.html): short facts with one word left out to write in.
+// Each is a shorter wording of a fact above, with the same source: [before, the missing word, after].
+export const QUICK_FACTS = [
+  { id: 'queen18', t: ['She became queen when she was only', '18', 'years old.'], src: ROYAL },
+  { id: 'reign63', t: ['She was queen for', '63', 'years.'], src: ROYAL },
+  { id: 'nine', t: ['She had', 'nine', 'children.'], src: 'https://www.historyhit.com/who-were-queen-victorias-9-children/' },
+  { id: 'dash', t: ['Her dog was a spaniel called', 'Dash', '.'], src: 'https://en.wikipedia.org/wiki/Dash_(spaniel)' },
+  { id: 'palace', t: ['She was the first king or queen to live at', 'Buckingham', 'Palace.'], src: 'https://www.royal.uk/royal-residences-kensington-palace' },
+  { id: 'stamp', t: ['Her face was on the first postage', 'stamp', 'in the world.'], src: 'https://en.wikipedia.org/wiki/Penny_Black' },
+  { id: 'train', t: ['She was the first British king or queen to ride on a', 'train', '.'], src: 'https://www.royal.uk/queen-celebrates-175th-anniversary-first-royal-train-journey' },
+  { id: 'diary', t: ['She wrote in her', 'diary', 'for 69 years.'], src: 'https://en.wikipedia.org/wiki/Queen_Victoria%27s_journals' },
+  { id: 'black', t: ['After Prince Albert died she always wore', 'black', 'clothes.'], src: ROYAL },
+  { id: 'machine', t: ['She had her own bathing', 'machine', 'on the beach.'], src: 'https://en.wikipedia.org/wiki/Osborne_House' },
+  { id: 'trees', t: ['A picture of her family made Christmas', 'trees', 'popular.'], src: 'https://en.wikipedia.org/wiki/Christmas_tree' },
+  { id: 'tall', t: ['She was small: only about 150 centimetres', 'tall', '.'], src: 'https://www.countryfile.com/people/royals/how-tall-was-queen-victoria' },
+];

@@ -1,6 +1,6 @@
 // Renders one task page from js/content.js. Each tasks/<id>.html is a small shell that calls render('<id>').
 import './pwa.js';
-import { TASKS, byId } from './tasks.js';
+import { TASKS, byId, FAST } from './tasks.js';
 import { CONTENT } from './content.js';
 import { CREDITS } from './credits.js';
 
@@ -18,6 +18,7 @@ export function render(id) {
   document.title = `${t.title} · Astra Victorians`;
   const i = TASKS.indexOf(t), prev = TASKS[i - 1], next = TASKS[i + 1];
   const hero = c.hero || t.img;
+  const fast = FAST.find(f => f.task === id);
   const html = `
 <div class="wrap">
   <header class="topbar">
@@ -63,7 +64,7 @@ export function render(id) {
 
   <section class="block">
     <h2>Printables</h2>
-    <div class="printables">${c.printables.map(p => `
+    <div class="printables">${(fast ? [{ ...fast, title: 'The fast page: ' + fast.title.charAt(0).toLowerCase() + fast.title.slice(1), pages: fast.pages + ' · ' + fast.mins }] : []).concat(c.printables).map(p => `
       <div class="printable">
         <div class="pv"><img src="../assets/previews/${p.preview}" alt="" loading="lazy"></div>
         <h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p><span class="pages">${esc(p.pages)}</span>
