@@ -46,6 +46,7 @@ export async function look(cfg) {
   const tabs = cfg.tabs.map(t => `<a class="lk-tab${t.on ? ' on' : ''}" href="${t.href}">${icon(t.icon)}<span>${esc(t.label)}</span></a>`).join('');
   const root = document.createElement('div');
   root.className = BARE ? 'lk lk-bare' : 'lk';
+  if (q.get('paper')) root.style.background = '#' + q.get('paper');   // dev: ?paper=ffffff, a plain backdrop for pictures to print
   root.dataset.model = cfg.id;
   root.innerHTML = `
   <canvas class="lk-stage" aria-label="${esc(cfg.label)}"></canvas>
@@ -234,6 +235,7 @@ export async function look(cfg) {
       mx = Math.max(mx, Math.abs(c.dot(right))); my = Math.max(my, Math.abs(c.dot(up)));
     }
     halfH = Math.max(my * H / fh, mx * H / fw) * 1.04;
+    if (q.get('ppu')) halfH = H / (2 * +q.get('ppu'));          // dev: ?ppu=<pixels per model unit> fixes the scale, to shoot two models alike
     const a = W / H;
     camera.left = -halfH * a; camera.right = halfH * a; camera.top = halfH; camera.bottom = -halfH;
     // a model can ask to sit a little right of or below the middle, clear of the title
